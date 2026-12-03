@@ -1,0 +1,45 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-disciplines
+      author: codex
+      changes:
+        - createTable:
+            tableName: disciplines
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: title
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: lecturer
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: semester
+                  type: INT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: credits
+                  type: INT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: department
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: study_format
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false

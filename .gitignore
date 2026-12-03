@@ -1,0 +1,19 @@
+# Maven output and IDE files
+**/target/
+**/build/
+**/.idea/
+**/*.iml
+
+# Local secrets and machine-specific config
+**/.env
+**/.env.*
+**/application-local.yml
+**/application-local.yaml
+**/google-credentials.json
+**/*.key
+**/*.p12
+
+# Local scratch
+**/work/
+**/.DS_Store
+**/Thumbs.db

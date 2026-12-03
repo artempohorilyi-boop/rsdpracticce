@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-disciplines.yaml
+  - include:
+      file: db/changelog/002-seed-disciplines.yaml
+  - include:
+      file: db/changelog/003-discipline-insights.yaml
+  - include:
+      file: db/changelog/004-discipline-full-text-search.yaml

@@ -1,0 +1,21 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-discipline-catalog-view
+      author: codex
+      changes:
+        - createView:
+            viewName: discipline_catalog_view
+            replaceIfExists: true
+            selectQuery: SELECT id, title, lecturer, department, credits FROM disciplines
+  - changeSet:
+      id: 004-count-disciplines-function
+      author: codex
+      changes:
+        - sql:
+            splitStatements: false
+            sql: >
+              CREATE OR REPLACE FUNCTION count_disciplines_by_department(p_department text)
+              RETURNS BIGINT
+              LANGUAGE SQL
+              STABLE
+              AS $$ SELECT COUNT(*) FROM disciplines WHERE LOWER(department) = LOWER(p_department) $$

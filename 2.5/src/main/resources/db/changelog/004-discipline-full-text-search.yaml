@@ -1,0 +1,32 @@
+databaseChangeLog:
+  - changeSet:
+      id: 005-discipline-search-vector
+      author: codex
+      changes:
+        - sql:
+            sql: ALTER TABLE disciplines ADD COLUMN search_vector tsvector
+        - sql:
+            sql: >
+              UPDATE disciplines
+              SET search_vector = to_tsvector('simple',
+                coalesce(title, '') || ' ' || coalesce(lecturer, '') || ' ' ||
+                coalesce(department, '') || ' ' || coalesce(study_format, ''))
+        - sql:
+            sql: CREATE INDEX idx_disciplines_search_vector ON disciplines USING GIN (search_vector)
+        - sql:
+            splitStatements: false
+            sql: >
+              CREATE OR REPLACE FUNCTION disciplines_search_vector_update() RETURNS trigger
+              LANGUAGE plpgsql AS $$
+              BEGIN
+                NEW.search_vector := to_tsvector('simple',
+                  coalesce(NEW.title, '') || ' ' || coalesce(NEW.lecturer, '') || ' ' ||
+                  coalesce(NEW.department, '') || ' ' || coalesce(NEW.study_format, ''));
+                RETURN NEW;
+              END;
+              $$
+        - sql:
+            sql: >
+              CREATE TRIGGER disciplines_search_vector_trigger
+              BEFORE INSERT OR UPDATE ON disciplines
+              FOR EACH ROW EXECUTE FUNCTION disciplines_search_vector_update()

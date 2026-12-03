@@ -1,0 +1,207 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-disciplines
+      author: codex
+      changes:
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 1 }
+              - column: { name: title, value: "Алгоритми та структури даних" }
+              - column: { name: lecturer, value: "Олена Коваль" }
+              - column: { name: semester, valueNumeric: 2 }
+              - column: { name: credits, valueNumeric: 5 }
+              - column: { name: department, value: "Комп'ютерних наук" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 2 }
+              - column: { name: title, value: "Бази даних" }
+              - column: { name: lecturer, value: "Андрій Мельник" }
+              - column: { name: semester, valueNumeric: 3 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Комп'ютерних наук" }
+              - column: { name: study_format, value: "лекції та практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 3 }
+              - column: { name: title, value: "Комп'ютерні мережі" }
+              - column: { name: lecturer, value: "Ірина Шевченко" }
+              - column: { name: semester, valueNumeric: 4 }
+              - column: { name: credits, valueNumeric: 5 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 4 }
+              - column: { name: title, value: "Розробка застосунків на Spring Boot" }
+              - column: { name: lecturer, value: "Сергій Литвин" }
+              - column: { name: semester, valueNumeric: 5 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 5 }
+              - column: { name: title, value: "Дискретна математика" }
+              - column: { name: lecturer, value: "Марія Бондар" }
+              - column: { name: semester, valueNumeric: 1 }
+              - column: { name: credits, valueNumeric: 3 }
+              - column: { name: department, value: "Математики" }
+              - column: { name: study_format, value: "лекції та практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 6 }
+              - column: { name: title, value: "Операційні системи" }
+              - column: { name: lecturer, value: "Віктор Савчук" }
+              - column: { name: semester, valueNumeric: 3 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Комп'ютерних наук" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 7 }
+              - column: { name: title, value: "Комп'ютерна графіка" }
+              - column: { name: lecturer, value: "Наталія Романюк" }
+              - column: { name: semester, valueNumeric: 4 }
+              - column: { name: credits, valueNumeric: 3 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 8 }
+              - column: { name: title, value: "Математичний аналіз" }
+              - column: { name: lecturer, value: "Оксана Ткач" }
+              - column: { name: semester, valueNumeric: 1 }
+              - column: { name: credits, valueNumeric: 5 }
+              - column: { name: department, value: "Математики" }
+              - column: { name: study_format, value: "лекції та практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 9 }
+              - column: { name: title, value: "Архітектура комп'ютерів" }
+              - column: { name: lecturer, value: "Павло Іваненко" }
+              - column: { name: semester, valueNumeric: 2 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Комп'ютерних наук" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 10 }
+              - column: { name: title, value: "Вебтехнології" }
+              - column: { name: lecturer, value: "Тетяна Климчук" }
+              - column: { name: semester, valueNumeric: 3 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 11 }
+              - column: { name: title, value: "Теорія ймовірностей" }
+              - column: { name: lecturer, value: "Михайло Дяченко" }
+              - column: { name: semester, valueNumeric: 3 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Математики" }
+              - column: { name: study_format, value: "лекції та практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 12 }
+              - column: { name: title, value: "Тестування програмного забезпечення" }
+              - column: { name: lecturer, value: "Юлія Мороз" }
+              - column: { name: semester, valueNumeric: 5 }
+              - column: { name: credits, valueNumeric: 3 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 13 }
+              - column: { name: title, value: "Комп'ютерна безпека" }
+              - column: { name: lecturer, value: "Богдан Кравець" }
+              - column: { name: semester, valueNumeric: 6 }
+              - column: { name: credits, valueNumeric: 5 }
+              - column: { name: department, value: "Комп'ютерних наук" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 14 }
+              - column: { name: title, value: "Методи оптимізації" }
+              - column: { name: lecturer, value: "Леся Гринь" }
+              - column: { name: semester, valueNumeric: 5 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Математики" }
+              - column: { name: study_format, value: "лекції та практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 15 }
+              - column: { name: title, value: "Розподілені системи" }
+              - column: { name: lecturer, value: "Дмитро Шульга" }
+              - column: { name: semester, valueNumeric: 6 }
+              - column: { name: credits, valueNumeric: 5 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 16 }
+              - column: { name: title, value: "Чисельні методи" }
+              - column: { name: lecturer, value: "Ірина Павленко" }
+              - column: { name: semester, valueNumeric: 4 }
+              - column: { name: credits, valueNumeric: 3 }
+              - column: { name: department, value: "Математики" }
+              - column: { name: study_format, value: "лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 17 }
+              - column: { name: title, value: "Мобільна розробка" }
+              - column: { name: lecturer, value: "Роман Бойко" }
+              - column: { name: semester, valueNumeric: 6 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 18 }
+              - column: { name: title, value: "Лінійна алгебра" }
+              - column: { name: lecturer, value: "Аліна Бойчук" }
+              - column: { name: semester, valueNumeric: 2 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Математики" }
+              - column: { name: study_format, value: "лекції та практичні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 19 }
+              - column: { name: title, value: "Хмарні обчислення" }
+              - column: { name: lecturer, value: "Вадим Черненко" }
+              - column: { name: semester, valueNumeric: 7 }
+              - column: { name: credits, valueNumeric: 4 }
+              - column: { name: department, value: "Інформаційних технологій" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - insert:
+            tableName: disciplines
+            columns:
+              - column: { name: id, valueNumeric: 20 }
+              - column: { name: title, value: "Комп'ютерний зір" }
+              - column: { name: lecturer, value: "Катерина Левченко" }
+              - column: { name: semester, valueNumeric: 7 }
+              - column: { name: credits, valueNumeric: 5 }
+              - column: { name: department, value: "Комп'ютерних наук" }
+              - column: { name: study_format, value: "лекції та лабораторні" }
+        - sql:
+            sql: ALTER TABLE disciplines ALTER COLUMN id RESTART WITH 21

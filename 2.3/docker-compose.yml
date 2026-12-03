@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: amazonua-postgres
+    environment:
+      POSTGRES_DB: amazonua
+      POSTGRES_USER: amazonua
+      POSTGRES_PASSWORD: amazonua
+    ports:
+      - "5432:5432"
+    volumes:
+      - amazonua-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U amazonua -d amazonua"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  amazonua-postgres-data:
